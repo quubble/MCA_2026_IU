@@ -52,3 +52,27 @@ class Matrix
         sc.close();
     }
 }
+
+
+
+/*
+ * MATRIX ADDITION (2 x 2)
+ *
+ * - a[][] stores the first matrix.
+ * - b[][] stores the second matrix.
+ * - sum[][] stores the addition result.
+ *
+ * IMPORTANT LOGIC:
+ * - Outer loop (i) controls rows.
+ * - Inner loop (j) controls columns.
+ * - i = 0 represents the first row.
+ * - i = 1 represents the second row.
+ * - j = 0 represents the first column.
+ * - j = 1 represents the second column.
+ *
+ * MATRIX ADDITION FORMULA:
+ * sum[i][j] = a[i][j] + b[i][j];
+ *
+ * - Elements at the same positions are added.
+ * - Both matrices must have the same dimensions.
+ */
