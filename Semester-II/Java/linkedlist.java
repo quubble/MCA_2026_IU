@@ -1,3 +1,5 @@
+//JavaCollection: Linked List
+
 import java.util.*;
 
 public class Main {
